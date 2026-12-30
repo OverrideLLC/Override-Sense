@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar una vulnerabilidad de seguridad
+    url: https://github.com/OverrideLLC/Override-Sense/security/advisories/new
+    about: Reporta vulnerabilidades de forma privada, sin abrir un issue público.
+  - name: Guía de contribución
+    url: https://github.com/OverrideLLC/Override-Sense/blob/master/CONTRIBUTING.md
+    about: Consulta cómo contribuir y cómo preparar tu entorno de desarrollo.
