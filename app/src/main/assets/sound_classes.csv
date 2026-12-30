@@ -1,0 +1,498 @@
+index,label,category
+0,Habla,INFO
+1,Habla infantil,INFO
+2,Conversación,INFO
+3,Narración o monólogo,INFO
+4,Balbuceo,INFO
+5,Voz sintética,INFO
+6,Grito,WARNING
+7,Bramido,INFO
+8,Vitoreo,INFO
+9,Alarido,WARNING
+10,Niños gritando,WARNING
+11,Grito desgarrador,CRITICAL
+12,Susurro,INFO
+13,Risa,INFO
+14,Risa de Bebé,INFO
+15,Risita,INFO
+16,Risa contenida,INFO
+17,Carcajada,INFO
+18,Risita alegre,INFO
+19,Llanto,INFO
+20,Bebé Llorando,INFO
+21,Gemido,INFO
+22,Lamento,INFO
+23,Suspiro,INFO
+24,Canto,INFO
+25,Coro,INFO
+26,Yodel,INFO
+27,Cántico,INFO
+28,Mantra,INFO
+29,Niño cantando,INFO
+30,Canto sintético,INFO
+31,Rap,INFO
+32,Tarareo,INFO
+33,Quejido,INFO
+34,Gruñido humano,INFO
+35,Silbido,INFO
+36,Respiración,INFO
+37,Sibilancias,INFO
+38,Ronquidos,INFO
+39,Jadeo,INFO
+40,Resoplido,INFO
+41,Bufido,INFO
+42,Tos,INFO
+43,Carraspeo,INFO
+44,Estornudo,INFO
+45,Sorber por la nariz,INFO
+46,Correr,INFO
+47,Arrastrar los pies,INFO
+48,Pasos,INFO
+49,Masticación,INFO
+50,Mordisco,INFO
+51,Gárgaras,INFO
+52,Borborigmo,INFO
+53,Eructo,INFO
+54,Hipo,INFO
+55,Pedo,INFO
+56,Manos,INFO
+57,Chasquido de dedos,INFO
+58,Aplauso,INFO
+59,Latido del corazón,INFO
+60,Soplo cardíaco,INFO
+61,Ovación,INFO
+62,Aplausos,INFO
+63,Charla,INFO
+64,Multitud,INFO
+65,Murmullo de multitud,INFO
+66,Niños jugando,INFO
+67,Animal,INFO
+68,Mascotas,INFO
+69,Perro,INFO
+70,Ladrido,WARNING
+71,Ladrido agudo,INFO
+72,Aullido,INFO
+73,Guau guau,INFO
+74,Gruñido,WARNING
+75,Gemido de perro,INFO
+76,Gato,INFO
+77,Ronroneo,INFO
+78,Maullido,INFO
+79,Siseo,INFO
+80,Maullido lastimero,INFO
+81,Ganado,INFO
+82,Caballo,INFO
+83,Cascos de caballo,INFO
+84,Relincho,INFO
+85,Ganado vacuno,INFO
+86,Mugido,INFO
+87,Cencerro,INFO
+88,Cerdo,INFO
+89,Oink,INFO
+90,Cabra,INFO
+91,Balido,INFO
+92,Oveja,INFO
+93,Aves de corral,INFO
+94,Gallina y gallo,INFO
+95,Cloqueo,INFO
+96,Canto del gallo,INFO
+97,Pavo,INFO
+98,Glugluteo,INFO
+99,Pato,INFO
+100,Cuac,INFO
+101,Ganso,INFO
+102,Graznido,INFO
+103,Animales salvajes,INFO
+104,Grandes felinos,INFO
+105,Rugido,INFO
+106,Pájaro,INFO
+107,Canto de aves,INFO
+108,Pío,INFO
+109,Graznido de ave,INFO
+110,Paloma,INFO
+111,Arrullo,INFO
+112,Cuervo,INFO
+113,Graznido de cuervo,INFO
+114,Búho,INFO
+115,Ululato,INFO
+116,Aleteo de ave,INFO
+117,Cánidos,INFO
+118,Roedores,INFO
+119,Ratón,INFO
+120,Pisadas de roedor,INFO
+121,Insecto,INFO
+122,Grillo,INFO
+123,Mosquito,INFO
+124,Mosca,INFO
+125,Zumbido,INFO
+126,Abeja o avispa,INFO
+127,Rana,INFO
+128,Croar,INFO
+129,Serpiente,INFO
+130,Cascabel,INFO
+131,Canto de ballena,INFO
+132,Música,INFO
+133,Instrumento musical,INFO
+134,Instrumento de cuerda pulsada,INFO
+135,Guitarra,INFO
+136,Guitarra eléctrica,INFO
+137,Bajo eléctrico,INFO
+138,Guitarra acústica,INFO
+139,Guitarra de acero,INFO
+140,Tapping de guitarra,INFO
+141,Rasgueo,INFO
+142,Banjo,INFO
+143,Sitar,INFO
+144,Mandolina,INFO
+145,Cítara,INFO
+146,Ukelele,INFO
+147,Teclado musical,INFO
+148,Piano,INFO
+149,Piano eléctrico,INFO
+150,Órgano,INFO
+151,Órgano electrónico,INFO
+152,Órgano Hammond,INFO
+153,Sintetizador,INFO
+154,Sampler,INFO
+155,Clavecín,INFO
+156,Percusión,INFO
+157,Batería,INFO
+158,Caja de ritmos,INFO
+159,Tambor,INFO
+160,Redoblante,INFO
+161,Golpe de aro,INFO
+162,Redoble,INFO
+163,Bombo,INFO
+164,Timbales,INFO
+165,Tabla,INFO
+166,Platillo,INFO
+167,Charles,INFO
+168,Caja china,INFO
+169,Pandereta,INFO
+170,Sonajero,INFO
+171,Maraca,INFO
+172,Gong,INFO
+173,Campanas tubulares,INFO
+174,Percusión de macillos,INFO
+175,Marimba o xilófono,INFO
+176,Glockenspiel,INFO
+177,Vibráfono,INFO
+178,Tambor de acero,INFO
+179,Orquesta,INFO
+180,Instrumento de viento metal,INFO
+181,Corno francés,INFO
+182,Trompeta,INFO
+183,Trombón,INFO
+184,Instrumento de cuerda frotada,INFO
+185,Sección de cuerdas,INFO
+186,Violín,INFO
+187,Pizzicato,INFO
+188,Violonchelo,INFO
+189,Contrabajo,INFO
+190,Instrumento de viento madera,INFO
+191,Flauta,INFO
+192,Saxofón,INFO
+193,Clarinete,INFO
+194,Arpa,INFO
+195,Campana,INFO
+196,Campana de iglesia,INFO
+197,Cascabel navideño,INFO
+198,Timbre de bicicleta,WARNING
+199,Diapasón,INFO
+200,Campanilla,INFO
+201,Carillón de viento,INFO
+202,Repique de campanas,INFO
+203,Armónica,INFO
+204,Acordeón,INFO
+205,Gaita,INFO
+206,Didgeridoo,INFO
+207,Shofar,INFO
+208,Theremin,INFO
+209,Cuenco tibetano,INFO
+210,Scratching de DJ,INFO
+211,Música pop,INFO
+212,Hip hop,INFO
+213,Beatbox,INFO
+214,Rock,INFO
+215,Heavy metal,INFO
+216,Punk rock,INFO
+217,Grunge,INFO
+218,Rock progresivo,INFO
+219,Rock and roll,INFO
+220,Rock psicodélico,INFO
+221,Rhythm and blues,INFO
+222,Soul,INFO
+223,Reggae,INFO
+224,Country,INFO
+225,Swing,INFO
+226,Bluegrass,INFO
+227,Funk,INFO
+228,Música folk,INFO
+229,Música de Medio Oriente,INFO
+230,Jazz,INFO
+231,Disco,INFO
+232,Música clásica,INFO
+233,Ópera,INFO
+234,Música electrónica,INFO
+235,House,INFO
+236,Techno,INFO
+237,Dubstep,INFO
+238,Drum and bass,INFO
+239,Electrónica,INFO
+240,Música dance electrónica,INFO
+241,Música ambiental,INFO
+242,Trance,INFO
+243,Música latinoamericana,INFO
+244,Salsa,INFO
+245,Flamenco,INFO
+246,Blues,INFO
+247,Música infantil,INFO
+248,Música new age,INFO
+249,Música vocal,INFO
+250,A capela,INFO
+251,Música africana,INFO
+252,Afrobeat,INFO
+253,Música cristiana,INFO
+254,Gospel,INFO
+255,Música asiática,INFO
+256,Música carnática,INFO
+257,Música de Bollywood,INFO
+258,Ska,INFO
+259,Música tradicional,INFO
+260,Música independiente,INFO
+261,Canción,INFO
+262,Música de fondo,INFO
+263,Música de tema,INFO
+264,Jingles,INFO
+265,Banda sonora,INFO
+266,Canción de cuna,INFO
+267,Música de videojuegos,INFO
+268,Música navideña,INFO
+269,Música bailable,INFO
+270,Música de boda,INFO
+271,Música alegre,INFO
+272,Música triste,INFO
+273,Música tierna,INFO
+274,Música emocionante,INFO
+275,Música enojada,INFO
+276,Música de terror,INFO
+277,Viento,INFO
+278,Hojas moviéndose,INFO
+279,Ruido de viento,INFO
+280,Tormenta eléctrica,WARNING
+281,Trueno,WARNING
+282,Agua,INFO
+283,Lluvia,INFO
+284,Gota de lluvia,INFO
+285,Lluvia sobre superficie,INFO
+286,Arroyo,INFO
+287,Cascada,INFO
+288,Océano,INFO
+289,Olas,INFO
+290,Vapor,INFO
+291,Borboteo,INFO
+292,Fuego,CRITICAL
+293,Chisporroteo,INFO
+294,Vehículo,INFO
+295,Embarcación,INFO
+296,Velero,INFO
+297,Bote de remos o kayak,INFO
+298,Lancha motora,INFO
+299,Barco,INFO
+300,Vehículo automotor,INFO
+301,Auto,INFO
+302,Bocina de auto,WARNING
+303,Pito,INFO
+304,Alarma de auto,CRITICAL
+305,Ventanilla eléctrica,INFO
+306,Derrape,WARNING
+307,Chirrido de llantas,WARNING
+308,Auto pasando,INFO
+309,Auto de carreras,INFO
+310,Camión,INFO
+311,Freno de aire,WARNING
+312,Bocina de camión,WARNING
+313,Pitido de reversa,WARNING
+314,Camión de helados,INFO
+315,Autobús,INFO
+316,Vehículo de emergencia,CRITICAL
+317,Sirena de Policía,CRITICAL
+318,Sirena de Ambulancia,CRITICAL
+319,Sirena de Bomberos,CRITICAL
+320,Motocicleta,INFO
+321,Ruido de tráfico,INFO
+322,Transporte ferroviario,INFO
+323,Tren,INFO
+324,Silbato de tren,WARNING
+325,Bocina de tren,WARNING
+326,Vagón de tren,INFO
+327,Chirrido de ruedas de tren,WARNING
+328,Metro subterráneo,INFO
+329,Aeronave,INFO
+330,Motor de avión,INFO
+331,Motor a reacción,INFO
+332,Hélice,INFO
+333,Helicóptero,INFO
+334,Avión,INFO
+335,Bicicleta,INFO
+336,Patineta,INFO
+337,Motor,INFO
+338,Motor de alta frecuencia,INFO
+339,Taladro dental,INFO
+340,Cortacésped,WARNING
+341,Motosierra,WARNING
+342,Motor de frecuencia media,INFO
+343,Motor de frecuencia baja,INFO
+344,Cascabeleo del motor,INFO
+345,Arranque del motor,INFO
+346,Motor en ralentí,INFO
+347,Aceleración,INFO
+348,Puerta,INFO
+349,Timbre de Puerta,WARNING
+350,Ding-dong,WARNING
+351,Puerta corrediza,INFO
+352,Portazo,WARNING
+353,Tocan la Puerta,WARNING
+354,Golpecito,INFO
+355,Rechinido,INFO
+356,Abrir o cerrar alacena,INFO
+357,Abrir o cerrar cajón,INFO
+358,Trastes y ollas,INFO
+359,Cubiertos,INFO
+360,Picar comida,INFO
+361,Freír comida,INFO
+362,Microondas,INFO
+363,Licuadora,INFO
+364,Grifo,INFO
+365,Lavabo llenándose o lavándose,INFO
+366,Bañera llenándose o lavándose,INFO
+367,Secador de pelo,INFO
+368,Descarga del inodoro,INFO
+369,Cepillo de dientes,INFO
+370,Cepillo eléctrico,INFO
+371,Aspiradora,INFO
+372,Cierre,INFO
+373,Llaves sonando,INFO
+374,Moneda cayendo,INFO
+375,Tijeras,INFO
+376,Afeitadora eléctrica,INFO
+377,Barajar cartas,INFO
+378,Tecleo,INFO
+379,Máquina de escribir,INFO
+380,Teclado de computadora,INFO
+381,Escritura,INFO
+382,Alarma,CRITICAL
+383,Teléfono,WARNING
+384,Campanilla de teléfono,WARNING
+385,Tono de llamada,WARNING
+386,Marcado telefónico,INFO
+387,Tono de marcar,INFO
+388,Tono de ocupado,INFO
+389,Despertador,WARNING
+390,Sirena,CRITICAL
+391,Sirena de Defensa Civil,CRITICAL
+392,Zumbador (Buzzer),WARNING
+393,Detector de Humo,CRITICAL
+394,Alarma de Incendio,CRITICAL
+395,Sirena de niebla,WARNING
+396,Silbato,WARNING
+397,Silbato de vapor,WARNING
+398,Mecanismos,INFO
+399,Trinquete,INFO
+400,Reloj,INFO
+401,Tic,INFO
+402,Tic-tac,INFO
+403,Engranajes,INFO
+404,Poleas,INFO
+405,Máquina de coser,INFO
+406,Ventilador mecánico,INFO
+407,Aire acondicionado,INFO
+408,Caja registradora,INFO
+409,Impresora,INFO
+410,Cámara,INFO
+411,Cámara réflex,INFO
+412,Herramientas,INFO
+413,Martillo,WARNING
+414,Martillo neumático,WARNING
+415,Aserrado,WARNING
+416,Lima,INFO
+417,Lijado,INFO
+418,Herramienta eléctrica,WARNING
+419,Taladro,WARNING
+420,Explosión,CRITICAL
+421,Disparo,CRITICAL
+422,Ametralladora,CRITICAL
+423,Ráfaga de disparos,CRITICAL
+424,Fuego de artillería,CRITICAL
+425,Pistola de juguete,INFO
+426,Fuegos artificiales,WARNING
+427,Petardo,WARNING
+428,Estallido,WARNING
+429,Erupción,WARNING
+430,Retumbo,WARNING
+431,Madera,INFO
+432,Hachazo,INFO
+433,Astilla,INFO
+434,Crujido,INFO
+435,Vidrio,INFO
+436,Tintineo,INFO
+437,Cristal roto,CRITICAL
+438,Líquido,INFO
+439,Salpicadura,INFO
+440,Chapoteo,INFO
+441,Aplastamiento húmedo,INFO
+442,Goteo,INFO
+443,Verter,INFO
+444,Hilo de agua,INFO
+445,Chorro,INFO
+446,Llenar con líquido,INFO
+447,Rociado,INFO
+448,Bomba de líquido,INFO
+449,Revolver,INFO
+450,Hervor,INFO
+451,Sonar,INFO
+452,Flecha,INFO
+453,Silbido de aire,INFO
+454,Golpe sordo,INFO
+455,Golpe seco,INFO
+456,Afinador electrónico,INFO
+457,Unidad de efectos,INFO
+458,Efecto chorus,INFO
+459,Bote de balón de baloncesto,INFO
+460,Estallido fuerte,WARNING
+461,Bofetada,WARNING
+462,Golpe fuerte,WARNING
+463,Choque o estruendo,WARNING
+464,Rotura,WARNING
+465,Rebote,INFO
+466,Látigo,WARNING
+467,Aleteo,INFO
+468,Rasguño,INFO
+469,Raspado,INFO
+470,Frotar,INFO
+471,Rodar,INFO
+472,Trituración,INFO
+473,Arrugar papel,INFO
+474,Rasgar,INFO
+475,Pitido,WARNING
+476,Ping,INFO
+477,Ding,INFO
+478,Estruendo metálico,INFO
+479,Chirrido,WARNING
+480,Crujido de madera,INFO
+481,Susurro de hojas,INFO
+482,Zumbido mecánico,INFO
+483,Estrépito,INFO
+484,Siseo,INFO
+485,Clic,INFO
+486,Traqueteo,INFO
+487,Retumbar,INFO
+488,Chapuzón,INFO
+489,Cascabeleo,INFO
+490,Zumbido,INFO
+491,Zumbido agudo,INFO
+492,Boing,INFO
+493,Crujido,INFO
+517,Vibración,INFO
+518,Televisión,INFO
+519,Radio,INFO

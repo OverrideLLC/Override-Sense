@@ -24,6 +24,8 @@ import org.override.sense.feature.settings.domain.SettingsRepository
 import java.time.LocalDateTime
 import java.util.UUID
 
+private const val REPEAT_SUPPRESSION_MS = 5_000L
+
 class MonitorWorker(
     context: Context,
     params: WorkerParameters
@@ -55,6 +57,9 @@ class MonitorWorker(
         val foregroundInfo = createForegroundInfo()
         setForeground(foregroundInfo)
 
+        var lastSoundName: String? = null
+        var lastSoundTime = 0L
+
         try {
             audioRecorder.startRecording(
                 microphoneSensitivity = monitorSettings.microphoneSensitivity,
@@ -64,9 +69,15 @@ class MonitorWorker(
                 
                 if (results.isNotEmpty()) {
                     val bestMatch = results.first()
+                    val now = System.currentTimeMillis()
+                    val isRepeatedSound = bestMatch.label == lastSoundName &&
+                        now - lastSoundTime < REPEAT_SUPPRESSION_MS
                     
                     // Use configured detection threshold
-                    if (bestMatch.score > monitorSettings.detectionThreshold) {
+                    if (bestMatch.score > monitorSettings.detectionThreshold && !isRepeatedSound) {
+                        lastSoundName = bestMatch.label
+                        lastSoundTime = now
+                        
                         val event = SoundEvent(
                             id = UUID.randomUUID().toString(),
                             name = bestMatch.label,

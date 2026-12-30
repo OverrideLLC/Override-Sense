@@ -120,15 +120,27 @@ private fun getIconForSound(soundName: String?): ImageVector {
         // CRITICAL - Fire alarms and smoke
         soundName.contains("Alarma de Incendio", ignoreCase = true) -> Icons.Filled.LocalFireDepartment
         soundName.contains("Detector de Humo", ignoreCase = true) -> Icons.Filled.SmokeFree
+        soundName.contains("Fuego", ignoreCase = true) -> Icons.Filled.LocalFireDepartment
         
-        // CRITICAL - Sirens
+        // CRITICAL - Sirens and emergency sounds
         soundName.contains("Sirena", ignoreCase = true) -> Icons.Filled.Warning
+        soundName.contains("Explosión", ignoreCase = true) -> Icons.Filled.Warning
+        soundName.contains("Disparo", ignoreCase = true) -> Icons.Filled.Warning
+        soundName.contains("Ametralladora", ignoreCase = true) -> Icons.Filled.Warning
+        soundName.contains("Artillería", ignoreCase = true) -> Icons.Filled.Warning
+        soundName.contains("Cristal roto", ignoreCase = true) -> Icons.Filled.Warning
         
         // WARNING - Doorbell and knocking
         soundName.contains("Timbre", ignoreCase = true) -> Icons.Filled.Doorbell
         soundName.contains("Ding-dong", ignoreCase = true) -> Icons.Filled.Doorbell
         soundName.contains("Puerta", ignoreCase = true) -> Icons.Filled.Doorbell
         soundName.contains("Zumbador", ignoreCase = true) -> Icons.Filled.NotificationsActive
+        
+        // WARNING - Alarms and phone
+        soundName.contains("Alarma", ignoreCase = true) -> Icons.Filled.NotificationsActive
+        soundName.contains("Teléfono", ignoreCase = true) -> Icons.Filled.NotificationsActive
+        soundName.contains("Llamada", ignoreCase = true) -> Icons.Filled.NotificationsActive
+        soundName.contains("Despertador", ignoreCase = true) -> Icons.Filled.NotificationsActive
         
         // INFO - Baby sounds
         soundName.contains("Bebé", ignoreCase = true) -> Icons.Filled.ChildCare
